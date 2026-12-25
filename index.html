@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Árvore dos Momentos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="scene">
+    <div class="snow snow-a"></div>
+    <div class="snow snow-b"></div>
+
+    <header class="topbar">
+      <p class="eyebrow">NATAL EM MEMÓRIAS</p>
+      <h1>Árvore dos Momentos</h1>
+    </header>
+
+    <section class="christmas-card" aria-label="Árvore de Natal com fotos">
+      <div class="star" aria-hidden="true">★</div>
+
+      <div class="tree">
+        <div class="tree-layer layer-1"></div>
+        <div class="tree-layer layer-2"></div>
+        <div class="tree-layer layer-3"></div>
+        <div class="tree-layer layer-4"></div>
+        <div class="trunk"></div>
+
+        <div class="garland garland-1"></div>
+        <div class="garland garland-2"></div>
+        <div class="garland garland-3"></div>
+
+        <div class="ornaments" id="ornaments"></div>
+      </div>
+
+      <div class="presents">
+        <button class="gift gift-small" id="openRedLetter" type="button" aria-label="Abrir presente vermelho" disabled></button>
+        <button class="gift gift-large" id="openLetter" type="button" aria-label="Abrir carta dentro do presente amarelo"></button>
+        <button class="gift gift-medium" id="openGreenLetter" type="button" aria-label="Abrir foto e carta dentro do presente verde">
+          <span class="gift-photo-frame">
+            <img src="FotosPresenteVerde/izabel.jpg (2).jpeg" alt="Foto da Izabel" />
+          </span>
+        </button>
+      </div>
+      <div class="ground" aria-hidden="true"></div>
+    </section>
+
+  </main>
+
+  <dialog class="love-modal" id="loveModal">
+    <button class="close-modal" id="closeLove" type="button" aria-label="Fechar">×</button>
+    <div class="love-burst" id="loveBurst" aria-hidden="true"></div>
+    <div class="love-heart" aria-label="Eu te amo">
+      <span>Eu te amo</span>
+      <small>para sempre</small>
+    </div>
+  </dialog>
+
+  <dialog class="photo-modal" id="photoModal">
+    <button class="close-modal" id="closeModal" type="button" aria-label="Fechar">×</button>
+    <div class="photo-frame">
+      <img id="modalImage" alt="Foto lembrada" />
+    </div>
+    <p id="modalCaption">Um momento especial</p>
+  </dialog>
+
+  <dialog class="letter-modal" id="letterModal">
+    <button class="close-modal" id="closeLetter" type="button" aria-label="Fechar carta">×</button>
+    <article class="letter">
+      <p class="letter-eyebrow">PARA IZABEL</p>
+      <h2>Feliz Natal</h2>
+      <div class="letter-photo" id="greenLetterPhoto" hidden>
+        <img src="FotosPresenteVerde/izabel.jpg (2).jpeg" alt="Foto da Izabel" />
+      </div>
+      <p>Você é linda de um jeito que faz qualquer lugar ficar mais bonito. Seu sorriso, seu olhar e seu jeitinho têm o poder de deixar meus dias muito mais especiais.</p>
+      <p>Você também é gostosa, encantadora e maravilhosa em cada detalhe. É impossível não admirar a mulher incrível que você é e o jeito único que você tem de fazer tudo parecer mais bonito.</p>
+      <p>Neste Natal, quero que você saiba que é muito preciosa para mim. Que seu brilho nunca diminua, que sua felicidade seja enorme e que você continue sendo essa pessoa linda por dentro e por fora.</p>
+      <p class="letter-signature">Com todo o meu amor</p>
+    </article>
+    <button class="music-button" id="musicToggle" type="button">
+      <span id="musicIcon" aria-hidden="true">▶</span>
+      <span id="musicLabel">Tocar Equalize - Pitty</span>
+    </button>
+    <audio id="equalizeAudio" preload="auto">
+      <source src="musica/equalize.wav" type="audio/wav" />
+      <source src="musica/equalize.ogg" type="audio/ogg" />
+      <source src="musica/equalize.mp3" type="audio/mpeg" />
+    </audio>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
