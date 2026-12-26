@@ -19,23 +19,20 @@ const equalizeAudio = document.querySelector('#equalizeAudio');
 let yellowOpened = false;
 let greenOpened = false;
 
-const photosByColor = {
-  red: [
-    'fotos/bonita-1.jpg.jpeg',
-    'fotos/bonita-2.jpg.jpeg',
-    'fotos/bonita-3.jpg.jpeg',
-    'fotos/bonita-4.jpg.jpeg'
-  ],
-  green: [
-    'fotos/casual-1.jpg.jpg',
-    'fotos/casual-2.jpg.jpeg',
-    'fotos/2312ae76-6e95-4520-a227-105402126b9b.jpg'
-  ],
-  yellow: [
-    'fotos/engracada-1.jpg.jpeg',
-    'fotos/engracada-2.jpg.jpeg'
-  ]
-};
+const photos = [
+  'Fotos/bonita-1.jpg.jpeg',
+  'Fotos/casual-1.jpg.jpg',
+  'Fotos/engracada-1.jpg.jpeg',
+  'Fotos/bonita-2.jpg.jpeg',
+  'Fotos/casual-2.jpg.jpeg',
+  'Fotos/engracada-2.jpg.jpeg',
+  'Fotos/bonita-3.jpg.jpeg',
+  'Fotos/casual-3.jpg.jpeg',
+  'Fotos/engrcada-3.jpg.jpg',
+  'Fotos/bonita-4.jpg.jpeg',
+  'Fotos/casual-4.jpg.jpeg',
+  'Fotos/engracada-4.jpg.jpeg'
+];
 
 const positions = [
   [50, 19], [35, 31], [66, 34], [50, 43],
@@ -55,9 +52,7 @@ function render() {
   Array.from({ length: 12 }, (_, i) => i).forEach(i => {
     const [x, y] = positions[i];
     const [color1, color2] = colors[i % colors.length];
-    const colorName = ['red', 'green', 'yellow'][i % 3];
-    const group = photosByColor[colorName];
-    const photo = group[Math.floor(i / 3) % group.length];
+    const photo = photos[i];
     const button = document.createElement('button');
     button.className = 'ornament';
     button.style.left = `${x}%`;
